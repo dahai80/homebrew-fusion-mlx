@@ -1,7 +1,7 @@
 class FusionCode < Formula
     desc "Local-first AI coding agent — Anthropic-compatible CLI over any endpoint or local MLX"
     homepage "https://github.com/dahai80/fusion-code"
-    version "0.8.77"
+    version "0.8.78"
     license "AGPL-3.0-or-later"
 
     base_url = "https://github.com/dahai80/fusion-code/releases/download/v#{version}"
@@ -9,21 +9,21 @@ class FusionCode < Formula
     on_macos do
         on_arm do
             url "#{base_url}/fusion-code-#{version}-darwin-arm64.tar.gz"
-            sha256 "026346ffe1878fed268f279e924d7be167ca85753d0a87937743f0d609b62972"
+            sha256 "1bd0c3f8a8c0239a345ef295ae4b5696847f339b601db63531741bf58b78cddc"
         end
         on_intel do
             url "#{base_url}/fusion-code-#{version}-darwin-x64.tar.gz"
-            sha256 "a00b81bd25189a9a2c225459f9df3d6a68ac742c7f73729c7843d3c5ded1f78d"
+            sha256 "31f935bdd18677cf8543e392f1c41a0f06dddb16162279e33add2c98d7a77aa9"
         end
     end
     on_linux do
         on_arm do
             url "#{base_url}/fusion-code-#{version}-linux-arm64.tar.gz"
-            sha256 "a2c4cae292a8314fa2217add663062075270b7e5e99489d70f75c57d5624e08c"
+            sha256 "76708a1f8a88391d15541708bb1d2018a6d6e711fbac42299f0928352cb0ac5b"
         end
         on_intel do
             url "#{base_url}/fusion-code-#{version}-linux-x64.tar.gz"
-            sha256 "cf34d9387a424eea880a1d5c09b48405f47f7e61e1c6295b094778644aa59d3d"
+            sha256 "c9665fe4cdb03b03f185b293b2214b1592723bd5b7097010e5c0b186852db5ff"
         end
     end
 
