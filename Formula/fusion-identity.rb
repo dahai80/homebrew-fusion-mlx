@@ -10,7 +10,7 @@
 class FusionIdentity < Formula
     desc "Fusion tenant-identity service — JWT issuer + tenant registry"
     homepage "https://github.com/dahai80/fusion-identity"
-    version "0.2.48"
+    version "0.2.53"
     license "MIT"
 
     base_url = "https://github.com/dahai80/fusion-identity/releases/download/v#{version}"
@@ -18,21 +18,21 @@ class FusionIdentity < Formula
     on_macos do
         on_arm do
             url "#{base_url}/fusion-identity-venv-#{version}-darwin-arm64.tar.gz"
-            sha256 "fb2ab60d5d20b30617421aaff8291575a45a59d584bd74dcddf1f0f7efa1bc27"
+            sha256 "c295d7ab1e784b4aec03f741b328a471cea5e927a7ed43d4716d4da39786a247"
         end
         on_intel do
             url "#{base_url}/fusion-identity-venv-#{version}-darwin-x64.tar.gz"
-            sha256 "d126fc0681c4df67eef7d381ea728e03ce361640def32ebdc119e2be02d36a4b"
+            sha256 "dc0948a3e67043a644dfe664652e8efa610b496dfee5bd9312d770ed190224d8"
         end
     end
     on_linux do
         on_arm do
             url "#{base_url}/fusion-identity-venv-#{version}-linux-arm64.tar.gz"
-            sha256 "60d12fe380ca22c4cdc877c187ad8c3a8dce5da45e875d602f886f19a00c8832"
+            sha256 "5f378821a44cdb1a9b2275bdbd16123d8a21f95608a2a979e7a3a4de7c6c7cb4"
         end
         on_intel do
             url "#{base_url}/fusion-identity-venv-#{version}-linux-x64.tar.gz"
-            sha256 "39877565ee4096ccd8a63a8d8fe6c3075e35717923b4a39d1e1986ab567f2b1e"
+            sha256 "17caf8eb3a33287c22ef4c3d604816e5a4f42a1d2c49bf23bbadd7479a839a28"
         end
     end
 
@@ -76,9 +76,10 @@ class FusionIdentity < Formula
         <<~EOS
             Required env (fail-closed — the service refuses to start without them):
               export FUSION_IDENTITY_JWT_KEY="$(openssl rand -hex 32)"
+              export FUSION_IDENTITY_KEK="$(openssl rand -hex 32)"   # must differ from JWT_KEY
               export FUSION_IDENTITY_SERVICE_TOKEN="$(openssl rand -hex 24)"
               export FUSION_BOOTSTRAP_ADMIN_USER=admin
-              export FUSION_BOOTSTRAP_ADMIN_PASS=adminpass
+              export FUSION_BOOTSTRAP_ADMIN_PASS="<at least 12 chars>"
 
             Full env table: https://github.com/dahai80/fusion-identity#configuration
         EOS
