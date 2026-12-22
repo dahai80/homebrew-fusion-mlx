@@ -1,8 +1,8 @@
 class FusionMlx < Formula
     desc "Unified local model management for Apple Silicon"
     homepage "https://github.com/dahai80/fusion-mlx"
-    url "https://github.com/dahai80/fusion-mlx/archive/refs/tags/v0.10.88.tar.gz"
-    sha256 "290bc59c0773f4115c42d1d920a479b9ba4f7eff0902e40bb5c1bc0b69e32c36"
+    url "https://github.com/dahai80/fusion-mlx/releases/download/v0.10.97/fusion-mlx-v0.10.97.tar.gz"
+    sha256 "2be3e265fe7487d638b97a5b0d5f0586655a63b09d3b882e1f3c7d3668b92cce"
     license "Apache-2.0"
     head "https://github.com/dahai80/fusion-mlx.git", branch: "main"
 
@@ -10,12 +10,12 @@ class FusionMlx < Formula
 
     # ARM64-native wheels — must be pre-built for macOS arm64
     resource "mlx" do
-        url "https://files.pythonhosted.org/packages/py3/m/mlx/mlx-0.32.0-cp312-cp312-macosx_14_0_arm64.whl"
+        url "https://files.pythonhosted.org/packages/aa/a6/489176d8a2a06137a299910057cc44dc3fccfb73151f7562fea2b75894d9/mlx-0.32.0-cp312-cp312-macosx_14_0_arm64.whl"
         sha256 "ea5a594355c89c0095eaba413fd39d4caa8642fa13432dfb0c9354d141046467"
     end
 
     resource "safetensors" do
-        url "https://files.pythonhosted.org/packages/py3/s/safetensors/safetensors-0.5.3-cp38-abi3-macosx_11_0_arm64.whl"
+        url "https://files.pythonhosted.org/packages/b8/3b/11f1b4a2f5d2ab7da34ecc062b0bc301f2be024d110a6466726bec8c055c/safetensors-0.5.3-cp38-abi3-macosx_11_0_arm64.whl"
         sha256 "21d01c14ff6c415c485616b8b0bf961c46b3b343ca59110d38d744e577f9cce7"
     end
 
