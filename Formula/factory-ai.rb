@@ -12,11 +12,11 @@ class FactoryAi < Formula
 
   # Prebuilt Go daemon per architecture; the sidecar runs in the venv below.
   if Hardware::CPU.arm?
-    url "https://github.com/dahai80/factory-ai/releases/download/v0.1.13/factory-ai-v0.1.13-darwin-arm64.tar.gz"
-    sha256 "2b846ef1b660b88e4c5f825028f9f49d2c65f323823482c46c0f8aa08c54ac84"
+    url "https://github.com/dahai80/factory-ai/releases/download/v0.1.14/factory-ai-v0.1.14-darwin-arm64.tar.gz"
+    sha256 "6f3af88e9f959633f374e5e06319360d0f23e7aa1c7b1b3c565e3e3d7f2457f8"
   else
-    url "https://github.com/dahai80/factory-ai/releases/download/v0.1.13/factory-ai-v0.1.13-darwin-amd64.tar.gz"
-    sha256 "410ccf0fca3ba9410df0650f7ca765e48b31ccc988dd78dd0b3fba7d989f5255"
+    url "https://github.com/dahai80/factory-ai/releases/download/v0.1.14/factory-ai-v0.1.14-darwin-amd64.tar.gz"
+    sha256 "9227046185fd1af049fe6cd03012685dce88f6c793f2b66d9af52f2642208ef9"
   end
 
   # pyyaml builds from sdist against libyaml.
@@ -26,8 +26,8 @@ class FactoryAi < Formula
   depends_on "rust"
 
   resource "fusion-channel" do
-    url "https://pypi.io/packages/source/f/fusion-channel/fusion_channel-0.1.8.tar.gz"
-    sha256 "cacb5b0917305332dce9de4c2227e226c2bf1bc051ec424e2d59ffcdce03ff20"
+    url "https://files.pythonhosted.org/packages/5a/b2/eb53c768b977cb9c288c49a5c19d717ec18f4aa8d35332ce86591f92c242/fusion_channel-0.1.10.tar.gz"
+    sha256 "2201072f815fd4a037f7c2cf2c77e5b8c30dbb6b4e6a4b32f815813ada2c8d43"
   end
 
   resource "aiosqlite" do
