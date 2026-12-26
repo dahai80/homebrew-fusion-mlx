@@ -1,8 +1,8 @@
 class FusionMlx < Formula
     desc "Unified local model management for Apple Silicon"
     homepage "https://github.com/dahai80/fusion-mlx"
-    url "https://github.com/dahai80/fusion-mlx/releases/download/v0.10.98/fusion-mlx-v0.10.98.tar.gz"
-    sha256 "c1e9a2344891e6e924139350a7aba8c94a272fe81ac556304dca227279f5d1ee"
+    url "https://github.com/dahai80/fusion-mlx/releases/download/v0.10.99/fusion-mlx-v0.10.99.tar.gz"
+    sha256 "a77b3aa6a00d3e401ab13b76352e5f9b56adc93f3589311ec79e0902b5ce23d1"
     license "Apache-2.0"
     head "https://github.com/dahai80/fusion-mlx.git", branch: "main"
 
