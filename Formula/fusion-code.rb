@@ -36,6 +36,15 @@ class FusionCode < Formula
         bin.install "fusion-code-#{os}-#{arch}" => "fusion-code"
     end
 
+    post_install do
+        # Homebrew strips the binary, invalidating the linker-signed adhoc
+        # signature; macOS then kills the process on first exec (SIGKILL,
+        # Code Signature Invalid). Re-sign adhoc after strip.
+        on_macos do
+            system "codesign", "--force", "--sign", "-", "#{bin}/fusion-code"
+        end
+    end
+
     def caveats
         <<~EOS
             Configure an Anthropic-compatible endpoint + key (the only required setup):
